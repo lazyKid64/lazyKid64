@@ -10,7 +10,7 @@
 
 - Mechanical Engineering undergrad at IIT Roorkee (2025–2029)
 - Interested in **Deep Learning**, **Agentic Systems** and **Web3**
-- Currently building safe onchain payments for AI agents
+- Currently learning how AI systems work under the hood
 - Contact me: [ishant_r@me.iitr.ac.in](mailto:ishant_r@me.iitr.ac.in)
 
 ### Projects
