@@ -29,7 +29,7 @@
 
 ### Achievements
 
-- 🥇 1st Place — **[Gnome Tavern Hackathon](https://dorahacks.io/hackathon/gnome-tavern/winner)** by Gno.land, $2,000, for Totient
+- 🥇 1st Place — **Gnome Tavern Hackathon** by Gno.land (Totient)
 - Finalist — **Scaler × Wispr Flow "India Runs on Voice"** (Haq Saathi)
 - 4th Place — **Sociothon 2026, IIT Roorkee** (Chakra)
 
