@@ -24,8 +24,8 @@
 ### Tech Stack
 
 - **Languages:** TypeScript, JavaScript, Python, Solidity, C++ and Go
-- **Libraries:** React, Next.js, Express, FastAPI, PyTorch, viem and OpenZeppelin
-- **Tools:** Foundry, Node.js, PostgreSQL, MongoDB, Git and Postman
+- **Libraries:** PyTorch, Keras, NumPy, Pandas, React, FastAPI and OpenZeppelin
+- **Tools:** Hugging Face, Kaggle, Jupyter, Docker, Foundry, MongoDB and Git
 
 ### Achievements
 
